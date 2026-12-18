@@ -85,8 +85,7 @@ Still open, not needed to ship v1:
 ## Coming change: Einbau ID role matrix (agreed 2026-09-30, not built yet)
 
 HELM will stop being "tick apps per person" and become the home of the role
-matrix. See `docs/permissions-matrix.xlsx` (master copy) and auth-worker's
-README for the full model. In short:
+matrix. See auth-worker's README (kept private) for the full model. In short:
 
 - Everyone gets a default role (Super Admin, Admin, Estimator, Project Manager,
   Project Coordinator, CRM, Accounting, Logistics), plus optional per-app role
