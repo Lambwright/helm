@@ -183,7 +183,7 @@ export default function Security({ onToast, onUnauthorized }) {
             </tbody>
           </table>
         ) : (
-          <div className="field-help">Nothing needs attention. Alerts cover: 5+ failed sign-ins for one person in an hour, 10+ refused attempts from one place in an hour, any sign-in or server-key call from outside {COUNTRY_HOME.join("/")}, sign-ins from a new IP, admin changes, and addresses blocked for probing.</div>
+          <div className="field-help">Nothing needs attention. Alerts cover repeated failed sign-ins for one person, repeated refused attempts from one place, any sign-in or server-key call from outside {COUNTRY_HOME.join("/")}, sign-ins from a new IP, admin changes, and addresses blocked for probing.</div>
         )}
       </div>
 
@@ -215,7 +215,7 @@ export default function Security({ onToast, onUnauthorized }) {
             </tbody>
           </table>
         ) : (
-          <div className="field-help">None in the last 30 days. An address is blocked for an hour after 8 invalid sessions or unknown-account sign-ins in 10 minutes, or at once if it touches a decoy; each repeat doubles the time, up to a week. Addresses someone signed in from in the last 30 days are never blocked, only alerted on.</div>
+          <div className="field-help">None recently. Addresses are blocked automatically after repeated invalid or unknown-account sign-ins, or immediately on high-risk activity; repeat offenders are blocked for longer. Addresses with a recent successful sign-in are alerted rather than blocked.</div>
         )}
       </div>
 
